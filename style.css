@@ -12,11 +12,12 @@ body{
 }
 .container{
   width: 90%;
-  min-height: 200vh;
+  min-height: 100vh;
   color: var(--fontColor);
   background: var(--secondaryColor);
   margin: auto;
   padding-top:10px ;
+  padding-bottom:10px ;
 }
 .header{
   text-align: center;
@@ -139,7 +140,7 @@ a{
     background: white;
   }
 }
-@media screen and (min-width:520px) and (min-height:1000px){
+@media screen and (min-width:1000px){
   .btn-bio{
     flex-direction: row;
     justify-content: center;
@@ -154,7 +155,8 @@ a{
   p,span{
     font-size: 16px;
   }
-  .header{
+  .container{
     min-height: 100vh;
+    padding: 20px;
   }
 }
